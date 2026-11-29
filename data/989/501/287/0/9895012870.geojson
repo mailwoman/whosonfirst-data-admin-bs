@@ -9,6 +9,18 @@
     "geom:bbox":"-77.38333,25.01667,-77.38333,25.01667",
     "geom:latitude":25.01667,
     "geom:longitude":-77.38333,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Millar Heights",
+    "gn:country_code":"BS",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3571873,
+    "gn:latitude":25.01667,
+    "gn:longitude":-77.38333,
+    "gn:modification_date":"1993-12-30",
+    "gn:name":"Millar Heights",
+    "gn:timezone":"America/Nassau",
     "iso:country":"BS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669063 (New Providence), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3571873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3571873"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012870,
-    "wof:lastmodified":1795735261,
+    "wof:lastmodified":1795932384,
     "wof:name":"Millar Heights",
     "wof:parent_id":85669063,
     "wof:placetype":"locality",

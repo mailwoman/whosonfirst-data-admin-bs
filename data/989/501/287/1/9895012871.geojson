@@ -9,6 +9,17 @@
     "geom:bbox":"-77.47713,25.03254,-77.47713,25.03254",
     "geom:latitude":25.03254,
     "geom:longitude":-77.47713,
+    "gn:asciiname":"Nassau",
+    "gn:country_code":"BS",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11888109,
+    "gn:latitude":25.03254,
+    "gn:longitude":-77.47713,
+    "gn:modification_date":"2018-07-04",
+    "gn:name":"Nassau",
+    "gn:timezone":"America/Nassau",
     "iso:country":"BS",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85669063 (New Providence), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11888109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11888109"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895012871,
-    "wof:lastmodified":1795735261,
+    "wof:lastmodified":1795932384,
     "wof:name":"Nassau",
     "wof:parent_id":85669063,
     "wof:placetype":"locality",
